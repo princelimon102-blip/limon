@@ -1,0 +1,7 @@
+{
+  "name": "Copy of Molla.Com - Modern Bengali E-commerce Order System",
+  "description": "A high-performance, aesthetically pleasing Bengali order form and shopping assistant powered by Gemini API, featuring real-time AI support and a mobile-first responsive design for Molla.Com.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
